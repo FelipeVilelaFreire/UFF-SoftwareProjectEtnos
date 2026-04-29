@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir -p \"C:/Users/felip_x6n9d9e/OneDrive/Documentos/FELIPE/UFF/6_PERIODO/PROJETODESOFTWARE/src/ethnos\")",
+      "Bash(mkdir -p \"C:/Users/felip_x6n9d9e/OneDrive/Documentos/FELIPE/UFF/6_PERIODO/PROJETODESOFTWARE/docs\")",
+      "Bash(python -c \"from src.ethnos import Jogo, FabricaJogo; j = Jogo.criar_partida\\(['Alice','Bob','Carol','Dave']\\); print\\(j\\); j.iniciar_era\\(\\); print\\(j\\); print\\('Jogador atual:', j.jogador_atual\\(\\)\\)\")",
+      "Bash(py --version)",
+      "Bash(where python3 *)",
+      "Bash(where py *)",
+      "Bash(py -c \"from src.ethnos import Jogo; j = Jogo.criar_partida\\(['Alice','Bob','Carol','Dave']\\); print\\(j\\); j.iniciar_era\\(\\); print\\(j\\); print\\('Jogador atual:', j.jogador_atual\\(\\)\\)\")"
+    ]
+  }
+}
