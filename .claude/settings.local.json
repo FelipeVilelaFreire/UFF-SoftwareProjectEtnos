@@ -8,15 +8,12 @@
       "Bash(where python3 *)",
       "Bash(where py *)",
       "Bash(py -c \"from src.ethnos import Jogo; j = Jogo.criar_partida\\(['Alice','Bob','Carol','Dave']\\); print\\(j\\); j.iniciar_era\\(\\); print\\(j\\); print\\('Jogador atual:', j.jogador_atual\\(\\)\\)\")",
-      "WebSearch",
+      "Bash(git fetch *)",
+      "Bash(git reset *)",
+      "Bash(git clean *)",
       "Bash(git add *)",
       "Bash(git commit -m ' *)",
-      "Bash(git rm *)",
-      "Bash(python -c \"from backend.ethnos.jogo import Jogo; j = Jogo.criar_partida\\(['A','B','C','D']\\); print\\(j\\)\")",
-      "Bash(python -c ' *)",
-      "Bash(cp -r backend/ethnos backend/python/ethnos)",
-      "Bash(cp -r backend/routers backend/python/routers)",
-      "Bash(npm install *)"
+      "Bash(git push *)"
     ]
   }
 }
